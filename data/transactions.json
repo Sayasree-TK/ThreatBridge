@@ -1,0 +1,140 @@
+[
+  {
+    "id": "txn_001",
+    "userId": "user_001",
+    "accountNumber": "ACC1234567890",
+    "type": "debit",
+    "amount": 25000,
+    "currency": "INR",
+    "toAccount": "ACC9999888877",
+    "beneficiaryName": "Tech Solutions Pvt Ltd",
+    "channel": "mobile",
+    "timestamp": "2024-01-16T10:30:00Z",
+    "status": "completed",
+    "deviceId": "device_001",
+    "deviceType": "mobile",
+    "ipAddress": "103.45.67.89",
+    "location": {
+      "city": "Mumbai",
+      "country": "India",
+      "coordinates": { "lat": 19.0760, "lng": 72.8777 }
+    },
+    "riskScore": 15,
+    "flagged": false
+  },
+  {
+    "id": "txn_002",
+    "userId": "user_003",
+    "accountNumber": "ACC3456789012",
+    "type": "debit",
+    "amount": 95000,
+    "currency": "INR",
+    "toAccount": "ACC1111222233",
+    "beneficiaryName": "Unknown Recipient",
+    "channel": "web",
+    "timestamp": "2024-01-16T02:45:00Z",
+    "status": "completed",
+    "deviceId": "device_006",
+    "deviceType": "desktop",
+    "ipAddress": "45.123.67.201",
+    "location": {
+      "city": "Singapore",
+      "country": "Singapore",
+      "coordinates": { "lat": 1.3521, "lng": 103.8198 }
+    },
+    "riskScore": 85,
+    "flagged": true
+  },
+  {
+    "id": "txn_003",
+    "userId": "user_002",
+    "accountNumber": "ACC2345678901",
+    "type": "debit",
+    "amount": 12000,
+    "currency": "INR",
+    "toAccount": "ACC5555666677",
+    "beneficiaryName": "Online Store Payment",
+    "channel": "mobile",
+    "timestamp": "2024-01-16T14:20:00Z",
+    "status": "completed",
+    "deviceId": "device_003",
+    "deviceType": "mobile",
+    "ipAddress": "110.234.56.78",
+    "location": {
+      "city": "Delhi",
+      "country": "India",
+      "coordinates": { "lat": 28.7041, "lng": 77.1025 }
+    },
+    "riskScore": 10,
+    "flagged": false
+  },
+  {
+    "id": "txn_004",
+    "userId": "user_005",
+    "accountNumber": "ACC5678901234",
+    "type": "debit",
+    "amount": 85000,
+    "currency": "INR",
+    "toAccount": "ACC7777888899",
+    "beneficiaryName": "Cash Withdrawal ATM",
+    "channel": "atm",
+    "timestamp": "2024-01-15T23:50:00Z",
+    "status": "frozen",
+    "deviceId": "device_009",
+    "deviceType": "atm",
+    "ipAddress": "122.45.78.90",
+    "location": {
+      "city": "Kolkata",
+      "country": "India",
+      "coordinates": { "lat": 22.5726, "lng": 88.3639 }
+    },
+    "riskScore": 92,
+    "flagged": true
+  },
+  {
+    "id": "txn_005",
+    "userId": "user_004",
+    "accountNumber": "ACC4567890123",
+    "type": "credit",
+    "amount": 150000,
+    "currency": "INR",
+    "toAccount": "ACC4567890123",
+    "beneficiaryName": "Salary Credit",
+    "channel": "branch",
+    "timestamp": "2024-01-15T09:00:00Z",
+    "status": "completed",
+    "deviceId": "device_007",
+    "deviceType": "desktop",
+    "ipAddress": "115.67.89.123",
+    "location": {
+      "city": "Hyderabad",
+      "country": "India",
+      "coordinates": { "lat": 17.3850, "lng": 78.4867 }
+    },
+    "riskScore": 5,
+    "flagged": false
+  },
+  {
+    "id": "txn_006",
+    "userId": "user_003",
+    "accountNumber": "ACC3456789012",
+    "type": "debit",
+    "amount": 15000,
+    "currency": "INR",
+    "toAccount": "ACC2222333344",
+    "beneficiaryName": "Quick Transfer",
+    "channel": "mobile",
+    "timestamp": "2024-01-16T03:05:00Z",
+    "status": "completed",
+    "deviceId": "device_006",
+    "deviceType": "desktop",
+    "ipAddress": "45.123.67.201",
+    "location": {
+      "city": "Singapore",
+      "country": "Singapore",
+      "coordinates": { "lat": 1.3521, "lng": 103.8198 }
+    },
+    "riskScore": 78,
+    "flagged": true
+  }
+]

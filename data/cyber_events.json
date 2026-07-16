@@ -1,0 +1,121 @@
+[
+  {
+    "id": "cyber_001",
+    "userId": "user_003",
+    "eventType": "suspicious_login",
+    "severity": "high",
+    "timestamp": "2024-01-16T02:25:00Z",
+    "description": "Login attempt from new location (Singapore)",
+    "ipAddress": "45.123.67.201",
+    "deviceId": "device_006",
+    "location": {
+      "city": "Singapore",
+      "country": "Singapore"
+    },
+    "resolved": false,
+    "details": {
+      "failedAttempts": 3,
+      "successfulLogin": true,
+      "timeFromLastLogin": "10 hours"
+    }
+  },
+  {
+    "id": "cyber_002",
+    "userId": "user_005",
+    "eventType": "malware_detection",
+    "severity": "critical",
+    "timestamp": "2024-01-15T22:30:00Z",
+    "description": "Malware detected on device",
+    "ipAddress": "122.45.78.88",
+    "deviceId": "device_008",
+    "location": {
+      "city": "Kolkata",
+      "country": "India"
+    },
+    "resolved": false,
+    "details": {
+      "malwareType": "Banking Trojan",
+      "detectionSource": "Endpoint Security",
+      "quarantined": true
+    }
+  },
+  {
+    "id": "cyber_003",
+    "userId": "user_001",
+    "eventType": "phishing_attempt",
+    "severity": "medium",
+    "timestamp": "2024-01-15T16:45:00Z",
+    "description": "Phishing email clicked",
+    "ipAddress": "103.45.67.89",
+    "deviceId": "device_001",
+    "location": {
+      "city": "Mumbai",
+      "country": "India"
+    },
+    "resolved": true,
+    "details": {
+      "emailSubject": "Urgent: Verify Your Account",
+      "linkClicked": true,
+      "credentialsEntered": false
+    }
+  },
+  {
+    "id": "cyber_004",
+    "userId": "user_003",
+    "eventType": "failed_login",
+    "severity": "high",
+    "timestamp": "2024-01-16T02:20:00Z",
+    "description": "7 failed login attempts from Singapore",
+    "ipAddress": "45.123.67.201",
+    "deviceId": "device_006",
+    "location": {
+      "city": "Singapore",
+      "country": "Singapore"
+    },
+    "resolved": false,
+    "details": {
+      "attempts": 7,
+      "timeWindow": "15 minutes",
+      "accountLocked": false
+    }
+  },
+  {
+    "id": "cyber_005",
+    "userId": "user_005",
+    "eventType": "unauthorized_access",
+    "severity": "critical",
+    "timestamp": "2024-01-15T23:40:00Z",
+    "description": "Unauthorized access attempt detected",
+    "ipAddress": "122.45.78.90",
+    "deviceId": "device_009",
+    "location": {
+      "city": "Kolkata",
+      "country": "India"
+    },
+    "resolved": false,
+    "details": {
+      "accessType": "ATM",
+      "unusualTime": true,
+      "newDevice": true
+    }
+  },
+  {
+    "id": "cyber_006",
+    "userId": "user_002",
+    "eventType": "password_change",
+    "severity": "low",
+    "timestamp": "2024-01-16T09:00:00Z",
+    "description": "Password changed successfully",
+    "ipAddress": "110.234.56.78",
+    "deviceId": "device_003",
+    "location": {
+      "city": "Delhi",
+      "country": "India"
+    },
+    "resolved": true,
+    "details": {
+      "method": "OTP Verification",
+      "successful": true
+    }
+  }
+]

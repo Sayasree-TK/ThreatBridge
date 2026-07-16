@@ -1,0 +1,110 @@
+[
+  {
+    "id": "device_001",
+    "userId": "user_001",
+    "deviceType": "mobile",
+    "deviceName": "iPhone 14 Pro",
+    "fingerprint": "fp_abc123xyz789",
+    "firstSeen": "2023-01-15T10:30:00Z",
+    "lastSeen": "2024-01-16T10:30:00Z",
+    "trusted": true,
+    "ipAddress": "103.45.67.89",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)"
+  },
+  {
+    "id": "device_002",
+    "userId": "user_001",
+    "deviceType": "desktop",
+    "deviceName": "MacBook Pro",
+    "fingerprint": "fp_def456uvw123",
+    "firstSeen": "2023-02-20T14:00:00Z",
+    "lastSeen": "2024-01-15T18:45:00Z",
+    "trusted": true,
+    "ipAddress": "103.45.67.90",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"
+  },
+  {
+    "id": "device_003",
+    "userId": "user_002",
+    "deviceType": "mobile",
+    "deviceName": "Samsung Galaxy S23",
+    "fingerprint": "fp_ghi789rst456",
+    "firstSeen": "2022-06-20T14:20:00Z",
+    "lastSeen": "2024-01-16T14:20:00Z",
+    "trusted": true,
+    "ipAddress": "110.234.56.78",
+    "userAgent": "Mozilla/5.0 (Linux; Android 13)"
+  },
+  {
+    "id": "device_004",
+    "userId": "user_003",
+    "deviceType": "mobile",
+    "deviceName": "OnePlus 11",
+    "fingerprint": "fp_jkl012mno345",
+    "firstSeen": "2023-11-05T16:45:00Z",
+    "lastSeen": "2024-01-14T22:00:00Z",
+    "trusted": true,
+    "ipAddress": "103.55.77.99",
+    "userAgent": "Mozilla/5.0 (Linux; Android 13)"
+  },
+  {
+    "id": "device_005",
+    "userId": "user_003",
+    "deviceType": "desktop",
+    "deviceName": "Windows PC",
+    "fingerprint": "fp_pqr678stu901",
+    "firstSeen": "2024-01-10T10:00:00Z",
+    "lastSeen": "2024-01-13T15:30:00Z",
+    "trusted": false,
+    "ipAddress": "45.67.89.123",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "id": "device_006",
+    "userId": "user_003",
+    "deviceType": "desktop",
+    "deviceName": "Unknown Device",
+    "fingerprint": "fp_vwx234yza567",
+    "firstSeen": "2024-01-16T02:30:00Z",
+    "lastSeen": "2024-01-16T03:10:00Z",
+    "trusted": false,
+    "ipAddress": "45.123.67.201",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)"
+  },
+  {
+    "id": "device_007",
+    "userId": "user_004",
+    "deviceType": "desktop",
+    "deviceName": "Dell Laptop",
+    "fingerprint": "fp_bcd890efg123",
+    "firstSeen": "2021-03-10T11:00:00Z",
+    "lastSeen": "2024-01-16T07:20:00Z",
+    "trusted": true,
+    "ipAddress": "115.67.89.123",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "id": "device_008",
+    "userId": "user_005",
+    "deviceType": "mobile",
+    "deviceName": "Xiaomi Redmi Note",
+    "fingerprint": "fp_hij456klm789",
+    "firstSeen": "2024-01-10T09:30:00Z",
+    "lastSeen": "2024-01-15T20:00:00Z",
+    "trusted": true,
+    "ipAddress": "122.45.78.88",
+    "userAgent": "Mozilla/5.0 (Linux; Android 12)"
+  },
+  {
+    "id": "device_009",
+    "userId": "user_005",
+    "deviceType": "atm",
+    "deviceName": "ATM Terminal",
+    "fingerprint": "fp_nop012qrs345",
+    "firstSeen": "2024-01-15T23:45:00Z",
+    "lastSeen": "2024-01-15T23:55:00Z",
+    "trusted": false,
+    "ipAddress": "122.45.78.90",
+    "userAgent": "ATM/Terminal v2.1"
+  }
+]

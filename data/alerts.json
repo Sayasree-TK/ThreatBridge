@@ -1,0 +1,107 @@
+[
+  {
+    "id": "alert_001",
+    "userId": "user_003",
+    "accountNumber": "ACC3456789012",
+    "title": "Suspicious Foreign Transaction Detected",
+    "severity": "critical",
+    "type": "fraud",
+    "status": "open",
+    "riskScore": 92,
+    "confidence": 0.94,
+    "createdAt": "2024-01-16T02:50:00Z",
+    "triggeredRules": [
+      "new_country",
+      "high_transaction",
+      "unusual_hours",
+      "new_device",
+      "failed_logins"
+    ],
+    "relatedTransactions": ["txn_002", "txn_006"],
+    "relatedCyberEvents": ["cyber_001", "cyber_004"],
+    "description": "Large transaction (₹95,000) from Singapore at unusual hours with new device and multiple failed login attempts",
+    "recommendation": "Freeze account immediately and contact customer"
+  },
+  {
+    "id": "alert_002",
+    "userId": "user_005",
+    "accountNumber": "ACC5678901234",
+    "title": "Critical: Malware + High-Value ATM Withdrawal",
+    "severity": "critical",
+    "type": "cyber",
+    "status": "investigating",
+    "riskScore": 96,
+    "confidence": 0.97,
+    "createdAt": "2024-01-15T23:55:00Z",
+    "triggeredRules": [
+      "malware",
+      "high_transaction",
+      "unusual_hours",
+      "new_device",
+      "cyber_alert"
+    ],
+    "relatedTransactions": ["txn_004"],
+    "relatedCyberEvents": ["cyber_002", "cyber_005"],
+    "description": "Malware detected on user device followed by ₹85,000 ATM withdrawal at 11:50 PM from new device",
+    "recommendation": "Account frozen. Escalate to fraud investigation team immediately"
+  },
+  {
+    "id": "alert_003",
+    "userId": "user_001",
+    "accountNumber": "ACC1234567890",
+    "title": "Phishing Attempt Detected",
+    "severity": "medium",
+    "type": "cyber",
+    "status": "resolved",
+    "riskScore": 45,
+    "confidence": 0.78,
+    "createdAt": "2024-01-15T16:50:00Z",
+    "resolvedAt": "2024-01-15T17:30:00Z",
+    "triggeredRules": [
+      "phishing"
+    ],
+    "relatedTransactions": [],
+    "relatedCyberEvents": ["cyber_003"],
+    "description": "User clicked phishing link but did not enter credentials. Security awareness notification sent.",
+    "recommendation": "Monitor account for 48 hours. No immediate action required."
+  },
+  {
+    "id": "alert_004",
+    "userId": "user_003",
+    "accountNumber": "ACC3456789012",
+    "title": "Multiple Device Access Pattern",
+    "severity": "high",
+    "type": "behavioral",
+    "status": "open",
+    "riskScore": 78,
+    "confidence": 0.82,
+    "createdAt": "2024-01-16T03:15:00Z",
+    "triggeredRules": [
+      "multiple_devices",
+      "device_mismatch",
+      "velocity_spike"
+    ],
+    "relatedTransactions": ["txn_002", "txn_006"],
+    "relatedCyberEvents": ["cyber_001"],
+    "description": "Account accessed from 3 different devices in 30 minutes with 2 transactions totaling ₹110,000",
+    "recommendation": "Require additional verification for transactions"
+  },
+  {
+    "id": "alert_005",
+    "userId": "user_002",
+    "accountNumber": "ACC2345678901",
+    "title": "Normal Activity - Password Changed",
+    "severity": "low",
+    "type": "behavioral",
+    "status": "resolved",
+    "riskScore": 12,
+    "confidence": 0.65,
+    "createdAt": "2024-01-16T09:05:00Z",
+    "resolvedAt": "2024-01-16T09:10:00Z",
+    "triggeredRules": [],
+    "relatedTransactions": [],
+    "relatedCyberEvents": ["cyber_006"],
+    "description": "User successfully changed password using OTP verification. Normal security activity.",
+    "recommendation": "No action required. Continue monitoring."
+  }
+]

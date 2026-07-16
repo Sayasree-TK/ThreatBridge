@@ -1,0 +1,115 @@
+[
+  {
+    "id": "risk_001",
+    "userId": "user_001",
+    "accountNumber": "ACC1234567890",
+    "timestamp": "2024-01-16T10:30:00Z",
+    "totalScore": 18,
+    "riskLevel": "safe",
+    "confidence": 0.89,
+    "breakdown": {
+      "loginRisk": 10,
+      "transactionRisk": 15,
+      "deviceRisk": 5,
+      "behaviorRisk": 25,
+      "cyberAlertRisk": 30
+    },
+    "triggeredRules": ["phishing"],
+    "primaryConcerns": ["Phishing attempt detected but no credentials entered"]
+  },
+  {
+    "id": "risk_002",
+    "userId": "user_002",
+    "accountNumber": "ACC2345678901",
+    "timestamp": "2024-01-16T14:20:00Z",
+    "totalScore": 8,
+    "riskLevel": "safe",
+    "confidence": 0.92,
+    "breakdown": {
+      "loginRisk": 0,
+      "transactionRisk": 10,
+      "deviceRisk": 0,
+      "behaviorRisk": 5,
+      "cyberAlertRisk": 0
+    },
+    "triggeredRules": [],
+    "primaryConcerns": []
+  },
+  {
+    "id": "risk_003",
+    "userId": "user_003",
+    "accountNumber": "ACC3456789012",
+    "timestamp": "2024-01-16T03:10:00Z",
+    "totalScore": 92,
+    "riskLevel": "critical",
+    "confidence": 0.96,
+    "breakdown": {
+      "loginRisk": 85,
+      "transactionRisk": 90,
+      "deviceRisk": 95,
+      "behaviorRisk": 88,
+      "cyberAlertRisk": 92
+    },
+    "triggeredRules": [
+      "new_country",
+      "new_device",
+      "failed_logins",
+      "high_transaction",
+      "unusual_hours",
+      "velocity_spike",
+      "multiple_devices"
+    ],
+    "primaryConcerns": [
+      "New country login (Singapore)",
+      "High-value transaction at unusual hours",
+      "Multiple failed login attempts"
+    ]
+  },
+  {
+    "id": "risk_004",
+    "userId": "user_004",
+    "accountNumber": "ACC4567890123",
+    "timestamp": "2024-01-16T07:20:00Z",
+    "totalScore": 5,
+    "riskLevel": "safe",
+    "confidence": 0.94,
+    "breakdown": {
+      "loginRisk": 0,
+      "transactionRisk": 5,
+      "deviceRisk": 0,
+      "behaviorRisk": 0,
+      "cyberAlertRisk": 0
+    },
+    "triggeredRules": [],
+    "primaryConcerns": []
+  },
+  {
+    "id": "risk_005",
+    "userId": "user_005",
+    "accountNumber": "ACC5678901234",
+    "timestamp": "2024-01-15T23:55:00Z",
+    "totalScore": 98,
+    "riskLevel": "critical",
+    "confidence": 0.98,
+    "breakdown": {
+      "loginRisk": 75,
+      "transactionRisk": 95,
+      "deviceRisk": 100,
+      "behaviorRisk": 90,
+      "cyberAlertRisk": 100
+    },
+    "triggeredRules": [
+      "malware",
+      "unauthorized_access",
+      "new_device",
+      "high_transaction",
+      "unusual_hours",
+      "cyber_alert"
+    ],
+    "primaryConcerns": [
+      "Malware detection on device",
+      "Unauthorized ATM access",
+      "High-value withdrawal at midnight"
+    ]
+  }
+]
