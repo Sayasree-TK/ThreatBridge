@@ -254,7 +254,7 @@ Create:
 
 ```env
 GEMINI_API_KEY=your_api_key
-GEMINI_MODEL=gemini-2.5-pro
+GEMINI_MODEL=gemini-3.5-flash
 ```
 
 Without Gemini:
