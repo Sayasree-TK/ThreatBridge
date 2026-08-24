@@ -283,18 +283,10 @@ With Gemini:
 
 ### ThreatBridge AI
 
-- Vishalkumaran V — Developer
-- Viljon Kumar J — Presenter
-- Karthikeyan A S — Research Analyst
-
----
-
-## 🏆 FinSpark'26 Vision
-
-ThreatBridge AI reimagines banking security by unifying cybersecurity intelligence and transaction monitoring into a single AI-driven threat intelligence platform.
-
-By combining threat correlation, explainable AI, and risk-based automation, ThreatBridge enables financial institutions to detect threats earlier, investigate faster, and respond with confidence.
-
+- Vishalkumaran V 
+- Sayasree T K
+- Sankarprasath S
+- Rohini S
 ---
 
 <div align="center">
@@ -303,6 +295,5 @@ By combining threat correlation, explainable AI, and risk-based automation, Thre
 
 #### Connecting Cybersecurity Intelligence with Financial Trust
 
-Built for FinSpark'26 🚀
 
 </div>
